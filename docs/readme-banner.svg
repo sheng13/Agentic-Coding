@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Agentic-Coding — 俄羅斯方塊實作紀錄</title>
+  <desc id="desc">黑底紅色幾何方塊組成的裝飾標題橫幅，不是遊戲截圖。</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09090c"/><stop offset="1" stop-color="#290e16"/></linearGradient></defs>
+  <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
+  <path d="M0 330H1280M960 0V360M1120 0V360" stroke="#ffffff" stroke-opacity=".04"/>
+  <rect x="56" y="61" width="48" height="5" rx="2" fill="#ef405c"/>
+  <text x="56" y="105" fill="#fa697c" font-family="monospace" font-size="15" letter-spacing="3">SHENG13 / CODING NOTES</text>
+  <text x="52" y="187" fill="#faf7f8" font-family="Arial, sans-serif" font-size="64" font-weight="700">Agentic-Coding</text>
+  <text x="56" y="240" fill="#c7b6bc" font-family="sans-serif" font-size="24">俄羅斯方塊 · 單檔 HTML 實作紀錄</text>
+  <text x="56" y="305" fill="#947f88" font-family="monospace" font-size="15">CANVAS / KEYBOARD / WEB AUDIO</text>
+  <g transform="translate(923 66)" stroke="#f45870" stroke-width="1.5">
+    <g fill="#cf2946"><rect x="52" width="44" height="44" rx="6"/><rect x="0" y="52" width="44" height="44" rx="6"/><rect x="52" y="52" width="44" height="44" rx="6"/><rect x="104" y="52" width="44" height="44" rx="6"/></g>
+    <g fill="#541525"><rect x="156" y="112" width="44" height="44" rx="6"/><rect x="208" y="112" width="44" height="44" rx="6"/><rect x="104" y="164" width="44" height="44" rx="6"/><rect x="156" y="164" width="44" height="44" rx="6"/></g>
+    <path d="M0 240H252" stroke-opacity=".35"/>
+  </g>
+</svg>
